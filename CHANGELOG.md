@@ -1,3 +1,10 @@
+## [0.2.5] - 2026-12-10
+
+### Dependencies
+- Extend PHPUnit compatibility through version 13.
+- Require Laravel Pint 1.30 or newer while retaining PHP 8.2 compatibility.
+- Resolve current compatible development dependencies in CI.
+
 ## v0.2.4 - 2026-11-26
 
 - Fix failed-job payload inspection by looking up the selected job state instead of searching only the first 500 mixed-state jobs.
