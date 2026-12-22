@@ -1,3 +1,9 @@
+## [0.2.6] - 2026-12-22
+
+### Maintenance
+- Pin GitHub Actions to current immutable releases, including setup-php 2.41.0 and checkout v7.
+- Keep automated dependency and security checks current.
+
 ## [0.2.5] - 2026-12-10
 
 ### Dependencies
